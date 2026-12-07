@@ -270,7 +270,7 @@ and deployment.
         <div className="container">
           <h2>TECHNICAL SKILLS</h2>
           <div className="grid">
-            {["MERN Stack", "C & C++", "Flutter", "HTML & CSS","C#", "AWS", "Kotlin","Android Development","Swift.ui","ML","Python"].map((s) => (
+            {["MERN Stack","React"," REST APIs", "C","C++","MongoDB", "MySQL", "SQL Server", "Firebase", "Flutter", "HTML" , " CSS","Node.js", "Express.js","C#"," .NET" , "Kotlin","Android Development","ios & Swift.ui","ML","Python", ].map((s) => (
               <div key={s} className="card">{s}</div>
             ))}
           </div>
