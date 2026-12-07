@@ -391,17 +391,19 @@ tasks. Gained practical experience in data processing, programming, and applicat
   viewport={{ once: false, amount: 0.2 }}
 >
         <div className="container">
-          <h2>EDUCATION</h2>
+          <h2>EDUCATION</h2> <div className="card">
+            <h3>Master’s Degree</h3>
+            <p>M VOC Software Application Development  (2025-2027)</p>
+            <p>Cochin University and Science and Technology</p> 
+            <p>Relevant Coursework: Object-Oriented Programming, Data Structures and Algorithms, Full-Stack Development (MERN), Database and Backend Technologies, Web Technologies, Android Application Development, iOS Development, Cloud Computing.</p>
+          </div>
           <div className="card">
             <h3>Bachelor’s Degree</h3>
             <p>B VOC Software Development and System Adminstration  (2022-2025)</p>
             <p>Mahathma Gandhi University </p>
+            <p>	Relevant Coursework: Programming in C, Python Programming, JavaScript and Web Development, React.js, Node.js, PHP, Data Structures and Algorithms, Database Management Systems (MySQL, SQL Server), Software Engineering and Testing, ASP.NET MVC, Operating Systems and Linux Administration, Cloud Computing, Artificial Intelligence and Machine Learning.</p>
           </div>
-          <div className="card">
-            <h3>Post Graduation Degree</h3>
-            <p>M VOC Software Application Development  (2025-2027)</p>
-            <p>Cochin University and Science and Technology</p>
-          </div>
+         
         </div>
       </motion.section>
 
