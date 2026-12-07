@@ -297,14 +297,19 @@ and deployment.
           github: "https://github.com/kamal4ksk/movie-review-website"
         },
         {
-          title: "Resume Website",
-          desc: "A personal portfolio website showcasing projects and skills.",
-          github: "https://github.com/kamal4ksk/RESUME-"
-        },
-        {
           title: "Pet Shop Management System",
           desc: "A Desktop Application for managing pet shop inventory and sales.",
           github: "https://github.com/kamal4ksk/Pet-Shop-Management-System"
+        },
+        {
+          title: "Dino Run Game",
+          desc: "Developed a 2D endless runner game using Flutter, Dart, and the Flame game engine.",
+          github: "https://github.com/kamal4ksk/Dino_game-project"
+        },
+        {
+          title: "Resume Website",
+          desc: "A personal portfolio website showcasing projects and skills.",
+          github: "https://github.com/kamal4ksk/RESUME-"
         },
         {
           title: "Portfolio Website",
